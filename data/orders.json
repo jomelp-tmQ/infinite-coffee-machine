@@ -1,0 +1,18 @@
+[
+  {"id": 1, "type": "latte"},
+  {"id": 2, "type": "americano"},
+  {"id": 3, "type": "espresso"},
+  {"id": 4, "type": "cappuccino"},
+  {"id": 5, "type": "latte"},
+  {"id": 6, "type": "mocha"},
+  {"id": 7, "type": "americano"},
+  {"id": 8, "type": "espresso"},
+  {"id": 9, "type": "cappuccino"},
+  {"id": 10, "type": "latte"},
+  {"id": 11, "type": "americano"},
+  {"id": 12, "type": "espresso"},
+  {"id": 13, "type": "mocha"},
+  {"id": 14, "type": "cappuccino"},
+  {"id": 15, "type": "latte"}
+]
+

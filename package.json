@@ -1,0 +1,23 @@
+{
+  "name": "infinite-coffee-machine-challenge",
+  "version": "1.0.0",
+  "description": "ASG Challenger Series: Debug a deadlocking coffee machine simulation",
+  "main": "src/coffeeMachine.js",
+  "scripts": {
+    "start": "node src/coffeeMachine.js",
+    "test": "node src/testRun.js"
+  },
+  "keywords": [
+    "deadlock",
+    "async",
+    "concurrency",
+    "challenge",
+    "debugging"
+  ],
+  "author": "ASG",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
+
