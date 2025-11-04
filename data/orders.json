@@ -13,6 +13,11 @@
   {"id": 12, "type": "espresso"},
   {"id": 13, "type": "mocha"},
   {"id": 14, "type": "cappuccino"},
-  {"id": 15, "type": "latte"}
+  {"id": 15, "type": "latte"},
+  {"id": 16, "type": "mocha"},
+  {"id": 17, "type": "americano"},
+  {"id": 18, "type": "cappuccino"},
+  {"id": 19, "type": "latte"},
+  {"id": 20, "type": "espresso"}
 ]
 

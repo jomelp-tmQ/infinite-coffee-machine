@@ -36,8 +36,4 @@ jspm_packages/
 .DS_Store
 Thumbs.db
 
-# Solution files (for distribution)
-# Uncomment these when distributing to participants
-# SOLUTION_REFERENCE.md
-# INTERNAL_JUDGING_GUIDE.md
-
+solution/
